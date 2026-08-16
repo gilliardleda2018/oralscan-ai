@@ -1,0 +1,42 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+*.db
+.env
+config/*.local.json
+models/artifacts/
+*.pt
+*.pth
+*.ckpt
+*.onnx
+data/raw/
+data/processed/
+data/dev/
+data/runtime/
+supabase/.temp/
+.DS_Store
+
+# Release-safety guardrails: secrets and private keys
+.env.*
+!.env.example
+!frontend/.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Model artifacts and serialized research outputs
+*.joblib
+*.pkl
+*.pickle
+*.h5
+*.keras
+*.npy
+*.npz
+
+# Research tables/datasets are private by default.
+# Add a narrowly scoped !exception only after provenance/license review.
+*.csv
+*.tsv
+*.parquet

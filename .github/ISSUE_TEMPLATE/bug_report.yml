@@ -1,0 +1,50 @@
+name: Bug report
+description: Report a reproducible software defect that does not disclose sensitive information.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Do not include patient data, clinical images, credentials, tokens or private vulnerability
+        details. Security vulnerabilities must follow SECURITY.md instead of this form.
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: What happened?
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+      description: Provide a minimal reproducible example using synthetic/non-sensitive data.
+    validations:
+      required: true
+
+  - type: input
+    id: version
+    attributes:
+      label: OralScan AI version or commit
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: safety
+    attributes:
+      label: Safety confirmation
+      options:
+        - label: I have not included patient-identifiable information, restricted images, credentials or secrets.
+          required: true
+        - label: This report is not a private security vulnerability requiring responsible disclosure.
+          required: true

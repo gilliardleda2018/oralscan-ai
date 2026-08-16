@@ -1,0 +1,5 @@
+# OralScan AI recommended ML compatibility baseline.
+# Use with: pip install -r requirements.txt -c constraints-tested.txt
+# These pins target the CatBoost native __sklearn_tags__ implementation and should be revalidated in CI.
+scikit-learn==1.8.0
+catboost==1.2.10

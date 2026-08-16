@@ -1,0 +1,55 @@
+name: Feature request
+description: Propose an improvement consistent with the research and safety boundaries.
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Research or engineering problem
+      description: What problem would this change address?
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed change
+    validations:
+      required: true
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - API/backend
+        - Frontend
+        - Image quality
+        - Dataset governance
+        - Clinical model
+        - Visual model
+        - Multimodal fusion
+        - Security/privacy
+        - Documentation
+        - Infrastructure
+    validations:
+      required: true
+
+  - type: textarea
+    id: safety
+    attributes:
+      label: Safety and validation impact
+      description: Explain whether the proposal affects triage, uncertainty, model behavior, patient data or clinical wording.
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: confirmations
+    attributes:
+      label: Confirmations
+      options:
+        - label: I understand OralScan AI is a research system and this proposal must not imply diagnostic validity.
+          required: true
+        - label: I will not attach restricted clinical data or patient-identifiable information.
+          required: true

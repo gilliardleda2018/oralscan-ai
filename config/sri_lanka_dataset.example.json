@@ -1,0 +1,77 @@
+{
+  "dataset_name": "Peradeniya oral cavity images",
+  "source_doi": "10.5281/zenodo.10664056",
+  "publication_doi": "10.1016/j.oraloncology.2024.106946",
+  "license": "CC BY-NC-ND 4.0; restricted access",
+  "files": {
+    "patients": "Patientwise_data.csv",
+    "images": "Imagewise_data.csv",
+    "annotations": "Annotation.json",
+    "image_directory": "Images"
+  },
+  "patient_columns": {
+    "patient_id": "Patient_ID",
+    "age": "Age",
+    "sex": "Sex",
+    "smoking": "Smoking",
+    "alcohol": "Alcohol",
+    "betel_quid": "Betel_Quid",
+    "total_images": "Image_Count"
+  },
+  "image_columns": {
+    "image_id": "Image_ID",
+    "category": "Category",
+    "clinical_diagnosis": "Clinical_Diagnosis",
+    "annotated_regions": "Annotated_Regions",
+    "file_name": "Image_ID",
+    "patient_id": null
+  },
+  "image_patient_id_regex": "^(?P<patient_id>[^_]+)_",
+  "require_coco_match": true,
+  "expected_counts": {
+    "patients": 714,
+    "images": 3000,
+    "coco_images": 3000,
+    "categories": {
+      "OCA": 129,
+      "OPMD": 1394,
+      "Benign": 748,
+      "Healthy": 729
+    }
+  },
+  "histopathology_confirmation_rates": {
+    "OCA": 1.0,
+    "OPMD": 0.564,
+    "Benign": 0.154
+  },
+  "value_maps": {
+    "sex": {
+      "Male": "masculino",
+      "Female": "feminino"
+    },
+    "smoking_status": {
+      "1": "atual",
+      "0": "nunca",
+      "Yes": "atual",
+      "No": "nunca"
+    },
+    "alcohol_use": {
+      "1": "frequente",
+      "0": "nenhum",
+      "Yes": "frequente",
+      "No": "nenhum"
+    },
+    "boolean": {
+      "1": true,
+      "0": false,
+      "Yes": true,
+      "No": false
+    },
+    "target": {
+      "Healthy": 0,
+      "Benign": 0,
+      "OPMD": 1,
+      "OCA": 1
+    }
+  }
+}

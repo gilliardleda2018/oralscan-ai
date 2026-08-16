@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security vulnerability
+    url: https://github.com/gilliardleda2018/oralscan-ai/security/advisories/new
+    about: Use a private security advisory for vulnerabilities. Replace OWNER/REPOSITORY after publication.

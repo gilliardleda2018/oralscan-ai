@@ -1,0 +1,118 @@
+{
+  "catalog_version": "2026.08.11-v1",
+  "updated_at": "2026-08-11",
+  "datasets": [
+    {
+      "dataset_id": "smart-om",
+      "name": "SMART-OM",
+      "source_url": "https://doi.org/10.6084/m9.figshare.31341790",
+      "publication_doi": "10.1038/s41597-026-06954-5",
+      "modalities": ["clinical_intraoral_photo"],
+      "access": "open",
+      "license_id": "CC BY 4.0",
+      "license_scope": "Applies to Figshare item 31341790 version 1; attribution is required.",
+      "commercial_use": "allowed",
+      "derivatives_allowed": true,
+      "requires_data_use_agreement": false,
+      "subject_count": 331,
+      "image_count": 2469,
+      "patient_id_available": true,
+      "label_basis": ["mixed"],
+      "annotations": ["VGG Image Annotator polygons", "clinical metadata"],
+      "permitted_uses": ["exploration", "training", "benchmark", "reference"],
+      "limitations": [
+        "The reported class distribution is highly imbalanced.",
+        "The oral-cancer class is small and cannot support standalone clinical claims."
+      ]
+    },
+    {
+      "dataset_id": "memosa",
+      "name": "MeMoSA",
+      "source_url": "https://workbench.memosa.my/",
+      "publication_doi": "10.1038/s41597-026-06998-7",
+      "modalities": ["clinical_intraoral_photo"],
+      "access": "restricted",
+      "license_id": "CC-BY-4.0 and CC-BY-NC-4.0 by contributing collection",
+      "license_scope": "Institution-level collections retain separate licenses and data-use agreements.",
+      "commercial_use": "mixed",
+      "derivatives_allowed": true,
+      "requires_data_use_agreement": true,
+      "image_count": 30039,
+      "patient_id_available": true,
+      "label_basis": ["mixed"],
+      "annotations": ["lesion classifications", "referral recommendations", "clinical metadata"],
+      "permitted_uses": ["exploration", "training", "benchmark", "reference"],
+      "limitations": [
+        "Access requires registration, approval and acceptance of data-use agreements.",
+        "Commercial rights differ by contributing institution.",
+        "Not every diagnosis is confirmed by histopathology."
+      ]
+    },
+    {
+      "dataset_id": "ndb-ufes",
+      "name": "NDB-UFES Oral Cancer and Leukoplakia",
+      "source_url": "https://data.mendeley.com/datasets/bbmmm4wgr8",
+      "publication_doi": "10.1016/j.dib.2023.109128",
+      "modalities": ["histopathology"],
+      "access": "open",
+      "license_id": "CC-BY-4.0",
+      "license_scope": "Applies to NDB-UFES Mendeley Data version 4; attribution is required.",
+      "commercial_use": "allowed",
+      "derivatives_allowed": true,
+      "requires_data_use_agreement": false,
+      "subject_count": 69,
+      "image_count": 237,
+      "patient_id_available": true,
+      "label_basis": ["histopathology"],
+      "annotations": ["patient clinical metadata", "histopathological diagnosis"],
+      "permitted_uses": ["exploration", "training", "benchmark", "reference"],
+      "limitations": [
+        "Microscopy images are a different modality from smartphone photographs.",
+        "The 237 images represent 77 lesions from 69 patients, so every split must use patient IDs."
+      ]
+    },
+    {
+      "dataset_id": "hancock",
+      "name": "HANCOCK",
+      "source_url": "https://www.cancerimagingarchive.net/collection/hancock/",
+      "publication_doi": "10.7937/rcty-5h16",
+      "modalities": ["histopathology"],
+      "access": "open",
+      "license_id": "TCIA data usage policy; verify collection-specific terms",
+      "license_scope": "Citation and collection-specific usage requirements apply.",
+      "commercial_use": "unknown",
+      "derivatives_allowed": null,
+      "requires_data_use_agreement": false,
+      "subject_count": 763,
+      "patient_id_available": true,
+      "label_basis": ["histopathology"],
+      "annotations": ["whole-slide images", "tissue microarrays", "clinical data"],
+      "permitted_uses": ["exploration", "reference"],
+      "limitations": [
+        "Head-and-neck cohort is not limited to the oral cavity.",
+        "Whole-slide histopathology is not directly comparable with intraoral photography."
+      ]
+    },
+    {
+      "dataset_id": "iarc-oral-atlas",
+      "name": "IARC Digital Manual for Early Diagnosis of Oral Neoplasia",
+      "source_url": "https://learning.iarc.fr/edp/oral/",
+      "modalities": ["reference_atlas"],
+      "access": "reference_only",
+      "license_id": "REFERENCE_ONLY",
+      "license_scope": "No machine-learning reuse permission has been recorded by this project.",
+      "commercial_use": "unknown",
+      "derivatives_allowed": null,
+      "requires_data_use_agreement": false,
+      "image_count": 400,
+      "patient_id_available": false,
+      "label_basis": ["expert_consensus"],
+      "annotations": ["educational clinical descriptions"],
+      "permitted_uses": ["reference"],
+      "limitations": [
+        "Educational reference material is not a machine-learning training dataset.",
+        "Patient-level split information and training rights are unavailable."
+      ]
+    }
+  ]
+}
